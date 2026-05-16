@@ -1,5 +1,7 @@
 import axios from "axios";
-export async function getImagesByQuery(query) {
+
+export const perPage = 15;
+export async function getImagesByQuery(query, page) {
     const baseURL = 'https://pixabay.com';
     const endPoint = '/api/';
     const url = baseURL + endPoint;
@@ -10,7 +12,10 @@ export async function getImagesByQuery(query) {
         image_type: 'photo',
         orientation: 'horizontal',
         safesearch: true,
+        page: page,
+        per_page: perPage,
     };
+
 
     const response = await axios.get(url, { params });    
 

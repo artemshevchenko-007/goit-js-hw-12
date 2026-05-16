@@ -36,3 +36,15 @@ export function showLoader() {
 export function hideLoader() {
     loader.classList.add('hidden');
 }
+
+const loadMore = document.querySelector('button[type="button"]')
+
+export function showLoadMoreButton() {
+    loadMore.classList.remove('hidden');
+
+}
+
+export function hideLoadMoreButton() {
+    loadMore.classList.add('hidden');
+
+}

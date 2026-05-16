@@ -55,8 +55,6 @@
 }
 form {
   display: flex;
-  padding: 32px;
-  justify-content: center;
   gap: 8px;
   background-color: #fff;
 }
